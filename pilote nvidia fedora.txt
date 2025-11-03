@@ -1,0 +1,5 @@
+sudo dnf install -y fedora-workstation-repositories
+sudo dnf config-manager --set-enabled rpmfusion-nonfree-nvidia-driver
+sudo dnf install -y akmod-nvidia
+
+sudo dnf install -y xorg-x11-drv-nvidia-cuda nvidia-settings nvidia-persistenced
